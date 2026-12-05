@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iMailBux | Parcel & Mail Sorting Systems by ID Mail Systems, Inc.</title>
+<meta name="description" content="iMailBux (ID Mail Systems, Inc.) designs affordable parcel and mail sorting automation. Get a quote or chat with a sales agent on WhatsApp in minutes.">
+<meta name="theme-color" content="#0b2545">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b2545'/><path d='M14 22l18 13 18-13v22H14z' fill='%23ff6b1a'/><path d='M14 22h36L32 35z' fill='%23fff'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+  @theme {
+    --color-navy: #0b2545;
+    --color-navy-700: #13386b;
+    --color-navy-50: #eef3fa;
+    --color-brand: #ff6b1a;
+    --color-brand-600: #e85a0c;
+    --color-brand-50: #fff1e8;
+    --color-wa: #25d366;
+    --color-wa-600: #1ebe5b;
+    --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-sans: 'Inter', system-ui, sans-serif;
+  }
+</style>
+<style>
+  body { font-family: 'Inter', system-ui, sans-serif; color:#1e293b; }
+  h1,h2,h3,h4,.font-display { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+  .reveal { opacity:0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.show { opacity:1; transform:none; }
+  .grid-bg {
+    background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+  .belt { background: repeating-linear-gradient(90deg, #ff6b1a 0 22px, transparent 22px 44px); animation: belt 1.2s linear infinite; }
+  @keyframes belt { to { background-position: 44px 0; } }
+  @keyframes pulseRing { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55);} 100% { box-shadow: 0 0 0 20px rgba(37,211,102,0);} }
+  .pulse-ring { animation: pulseRing 2s infinite; }
+  @keyframes floaty { 0%,100%{ transform: translateY(0);} 50%{ transform: translateY(-8px);} }
+  .floaty { animation: floaty 5s ease-in-out infinite; }
+  .nav-link.active { color:#ff6b1a; }
+  .nav-link.active::after { width:100%; }
+  .nav-link { position:relative; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:-6px; height:2px; width:0; background:#ff6b1a; transition: width .25s; }
+  .nav-link:hover::after { width:100%; }
+  details > summary { list-style:none; cursor:pointer; }
+  details > summary::-webkit-details-marker { display:none; }
+  details[open] .chev { transform: rotate(180deg); }
+  .field { width:100%; border:1.5px solid #dbe3ee; border-radius:.75rem; padding:.75rem 1rem; background:#fff; transition:border .2s, box-shadow .2s; font-size:.95rem; }
+  .field:focus { outline:none; border-color:#ff6b1a; box-shadow:0 0 0 4px rgba(255,107,26,.15); }
+  .field.invalid { border-color:#ef4444; }
+  @media (prefers-reduced-motion: reduce) { .reveal{opacity:1;transform:none;transition:none} .belt,.floaty,.pulse-ring{animation:none} html{scroll-behavior:auto} }
+  section[id] { scroll-margin-top: 80px; }
+</style>
+</head>
+<body class="bg-white antialiased">
+
+<!-- Top info bar -->
+<div class="bg-navy text-white text-xs sm:text-sm">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+    <p class="flex items-center gap-2"><span class="inline-block w-2 h-2 rounded-full bg-wa animate-pulse"></span> Sales agents online Mon–Fri, 8am–5pm ET</p>
+    <div class="flex items-center gap-4">
+      <a href="tel:+18603443333" class="hover:text-brand flex items-center gap-1.5">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.3a1 1 0 01.95.68l1.1 3.3a1 1 0 01-.5 1.2l-1.6.9a11 11 0 005.2 5.2l.9-1.6a1 1 0 011.2-.5l3.3 1.1a1 1 0 01.7 1V19a2 2 0 01-2 2A16 16 0 013 5z"/></svg>
+        +1 860-344-3333</a>
+      <a href="mailto:sales@imailbux.com" class="hidden sm:flex hover:text-brand items-center gap-1.5">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M5 5h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg>
+        sales@imailbux.com</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header id="header" class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200 transition-shadow">
+  <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#top" class="flex items-center gap-2.5" aria-label="iMailBux home">
+      <svg class="w-10 h-10" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b2545"/><path d="M14 22l18 13 18-13v22H14z" fill="#ff6b1a"/><path d="M14 22h36L32 35z" fill="#fff"/></svg>
+      <span class="leading-tight">
+        <span class="block font-display font-extrabold text-xl text-navy tracking-tight">i<span class="text-brand">Mail</span>Bux</span>
+        <span class="block text-[10px] uppercase tracking-widest text-slate-500 font-semibold">ID Mail Systems, Inc.</span>
+      </span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700" aria-label="Main">
+      <a class="nav-link" href="#services">What We Offer</a>
+      <a class="nav-link" href="#how">How It Works</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#leadership">Leadership</a>
+      <a class="nav-link" href="#faq">FAQ</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button data-open-quote class="hidden sm:inline-flex items-center gap-2 bg-brand hover:bg-brand-600 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-lg shadow-brand/30 transition">Get a Quote</button>
+      <a href="#" class="wa-link hidden md:inline-flex items-center gap-2 bg-wa hover:bg-wa-600 text-white font-bold text-sm px-4 py-2.5 rounded-full transition" data-msg="Hi iMailBux, I'd like to speak with a sales agent.">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 01-2.4-1.5 9 9 0 01-1.6-2c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 000-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.8 1.1 2.8.7 3.3.7a2.8 2.8 0 001.9-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2z"/></svg>
+        Chat Now</a>
+      <button id="menuBtn" class="lg:hidden p-2 rounded-lg hover:bg-slate-100" aria-label="Open menu" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+    <div class="px-4 py-3 flex flex-col text-sm font-semibold text-slate-700">
+      <a class="py-3 border-b border-slate-100" href="#services">What We Offer</a>
+      <a class="py-3 border-b border-slate-100" href="#how">How It Works</a>
+      <a class="py-3 border-b border-slate-100" href="#about">About</a>
+      <a class="py-3 border-b border-slate-100" href="#leadership">Leadership</a>
+      <a class="py-3 border-b border-slate-100" href="#faq">FAQ</a>
+      <a class="py-3" href="#contact">Contact</a>
+      <div class="grid grid-cols-2 gap-2 pt-3">
+        <button data-open-quote class="bg-brand text-white font-bold py-3 rounded-xl">Get a Quote</button>
+        <a href="#" class="wa-link bg-wa text-white font-bold py-3 rounded-xl text-center" data-msg="Hi iMailBux, I'd like to speak with a sales agent.">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="relative bg-navy text-white overflow-hidden">
+  <div class="absolute inset-0 grid-bg"></div>
+  <div class="absolute -top-32 -right-32 w-[34rem] h-[34rem] rounded-full bg-brand/20 blur-3xl"></div>
+  <div class="absolute -bottom-40 -left-32 w-[30rem] h-[30rem] rounded-full bg-navy-700 blur-3xl"></div>
+  <div class="relative max-w-7xl mx-auto px-4 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <span class="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-xs font-semibold px-3 py-1.5 rounded-full">
+        <span class="w-2 h-2 rounded-full bg-brand"></span> Same trusted team since 1997 · Now at iMailBux
+      </span>
+      <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.05] tracking-tight">
+        Parcel &amp; mail sorting that <span class="text-brand">pays for itself.</span>
+      </h1>
+      <p class="mt-5 text-lg text-slate-200 max-w-xl">
+        Affordable, modular sorting automation for e-commerce, 3PL, mail services and postal operators. Designed, built, installed and supported by one US team.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <button data-open-quote class="inline-flex items-center gap-2 bg-brand hover:bg-brand-600 text-white font-bold px-7 py-4 rounded-full shadow-xl shadow-brand/30 transition hover:-translate-y-0.5">
+          Get a Free Quote
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <a href="#" class="wa-link pulse-ring inline-flex items-center gap-2 bg-wa hover:bg-wa-600 text-white font-bold px-7 py-4 rounded-full transition hover:-translate-y-0.5" data-msg="Hi iMailBux, I'd like to talk to a sales agent right now about a sorting system.">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 01-2.4-1.5 9 9 0 01-1.6-2c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 000-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.8 1.1 2.8.7 3.3.7a2.8 2.8 0 001.9-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2z"/></svg>
+          Talk to Sales on WhatsApp
+        </a>
+      </div>
+      <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-200">
+        <li class="flex items-center gap-2"><span class="text-brand">✔</span> No-obligation quote</li>
+        <li class="flex items-center gap-2"><span class="text-brand">✔</span> Reply in minutes</li>
+        <li class="flex items-center gap-2"><span class="text-brand">✔</span> Worldwide installs</li>
+      </ul>
+    </div>
+
+    <div class="relative">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl ring-1 ring-white/20">
+        <img src="https://images.pexels.com/photos/4487361/pexels-photo-4487361.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Warehouse team handling parcels" class="w-full h-[360px] lg:h-[440px] object-cover" loading="eager">
+        <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-transparent to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 h-2 belt"></div>
+      </div>
+      <div class="floaty absolute -bottom-6 -left-4 sm:-left-8 bg-white text-navy rounded-2xl shadow-2xl p-4 flex items-center gap-3">
+        <div class="w-12 h-12 rounded-xl bg-brand-50 text-brand grid place-items-center font-display font-extrabold text-lg">200+</div>
+        <div class="leading-tight"><p class="font-bold text-sm">Systems installed</p><p class="text-xs text-slate-500">across the USA &amp; globally</p></div>
+      </div>
+      <div class="floaty absolute -top-5 -right-2 sm:-right-6 bg-white text-navy rounded-2xl shadow-2xl p-4 flex items-center gap-3" style="animation-delay:1.5s">
+        <div class="w-12 h-12 rounded-xl bg-navy-50 text-navy grid place-items-center font-display font-extrabold text-lg">20y</div>
+        <div class="leading-tight"><p class="font-bold text-sm">Systems still running</p><p class="text-xs text-slate-500">built to last</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust stats -->
+<section class="bg-white border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+    <div class="reveal"><p class="font-display text-4xl font-extrabold text-navy"><span data-count="1997" data-plain="1">0</span></p><p class="text-sm text-slate-500 mt-1">Founded in Connecticut</p></div>
+    <div class="reveal"><p class="font-display text-4xl font-extrabold text-navy"><span data-count="200">0</span>+</p><p class="text-sm text-slate-500 mt-1">System installations</p></div>
+    <div class="reveal"><p class="font-display text-4xl font-extrabold text-navy"><span data-count="100">0</span>+</p><p class="text-sm text-slate-500 mt-1">Years combined industry experience</p></div>
+    <div class="reveal"><p class="font-display text-4xl font-extrabold text-brand">24/7</p><p class="text-sm text-slate-500 mt-1">WhatsApp &amp; email inbox</p></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-20 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="max-w-2xl reveal">
+      <p class="text-brand font-bold text-sm uppercase tracking-widest">What we offer</p>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">Sorting systems sized for your operation, small or large</h2>
+      <p class="mt-4 text-slate-600 text-lg">From a desktop OCR workstation to a fully automated industrial sorter. Start with what you need today and plug in more as you grow.</p>
+    </div>
+
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- card -->
+      <article class="reveal group bg-white rounded-2xl p-7 border border-slate-200 hover:border-brand/50 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand grid place-items-center group-hover:bg-brand group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8l-9-5-9 5m18 0l-9 5m9-5v8l-9 5m0-8L3 8m9 5v8M3 8v8l9 5"/></svg>
+        </div>
+        <h3 class="mt-5 text-xl font-bold text-navy">Packet &amp; Parcel Sorting (PPSS)</h3>
+        <p class="mt-2 text-slate-600">High-throughput sorting for e-commerce packets and parcels. Barcode and OCR reading with weighing and dimensioning included.</p>
+        <button data-open-quote data-interest="Packet Parcel Sorting System (PPSS)" class="mt-5 text-brand font-bold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">Request a quote →</button>
+      </article>
+      <article class="reveal group bg-white rounded-2xl p-7 border border-slate-200 hover:border-brand/50 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand grid place-items-center group-hover:bg-brand group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg>
+        </div>
+        <h3 class="mt-5 text-xl font-bold text-navy">Dispatcher MX Mail Sorting</h3>
+        <p class="mt-2 text-slate-600">Flexible, modular sorters for letters, flats and mixed mail streams. Ideal for mail service bureaus and postal operators.</p>
+        <button data-open-quote data-interest="Dispatcher MX Sorting System" class="mt-5 text-brand font-bold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">Request a quote →</button>
+      </article>
+      <article class="reveal group bg-white rounded-2xl p-7 border border-slate-200 hover:border-brand/50 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand grid place-items-center group-hover:bg-brand group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7V5a2 2 0 012-2h2M17 3h2a2 2 0 012 2v2M21 17v2a2 2 0 01-2 2h-2M7 21H5a2 2 0 01-2-2v-2M7 12h10"/></svg>
+        </div>
+        <h3 class="mt-5 text-xl font-bold text-navy">OCR &amp; Barcode Reading</h3>
+        <p class="mt-2 text-slate-600">Multi-line machine and handwritten OCR, 1D/2D barcodes and address recognition. Desktop and table-top versions available.</p>
+        <button data-open-quote data-interest="OCR / Desktop Workstation" class="mt-5 text-brand font-bold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">Request a quote →</button>
+      </article>
+      <article class="reveal group bg-white rounded-2xl p-7 border border-slate-200 hover:border-brand/50 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand grid place-items-center group-hover:bg-brand group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
+        </div>
+        <h3 class="mt-5 text-xl font-bold text-navy">Cross-Border &amp; Postal Automation</h3>
+        <p class="mt-2 text-slate-600">Best-cost routing, variable indicia printing and USPS presort barcoding for international and domestic mailers.</p>
+        <button data-open-quote data-interest="Cross-border / Postal automation" class="mt-5 text-brand font-bold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">Request a quote →</button>
+      </article>
+      <article class="reveal group bg-white rounded-2xl p-7 border border-slate-200 hover:border-brand/50 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand grid place-items-center group-hover:bg-brand group-hover:text-white transition">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.3 4.3a1.7 1.7 0 013.4 0 1.7 1.7 0 002.5 1l.1-.1a1.7 1.7 0 012.4 2.4l-.1.1a1.7 1.7 0 001 2.5 1.7 1.7 0 010 3.4 1.7 1.7 0 00-1 2.5l.1.1a1.7 1.7 0 01-2.4 2.4l-.1-.1a1.7 1.7 0 00-2.5 1 1.7 1.7 0 01-3.4 0 1.7 1.7 0 00-2.5-1l-.1.1a1.7 1.7 0 01-2.4-2.4l.1-.1a1.7 1.7 0 00-1-2.5 1.7 1.7 0 010-3.4 1.7 1.7 0 001-2.5l-.1-.1a1.7 1.7 0 012.4-2.4l.1.1a1.7 1.7 0 002.5-1z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3 class="mt-5 text-xl font-bold text-navy">Custom Solutions</h3>
+        <p class="mt-2 text-slate-600">Special projects, API integrations with your carriers and software, and designs tailored to your floor space and volumes.</p>
+        <button data-open-quote data-interest="Custom solution" class="mt-5 text-brand font-bold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">Request a quote →</button>
+      </article>
+      <article class="reveal group bg-navy rounded-2xl p-7 text-white relative overflow-hidden">
+        <div class="absolute -right-10 -bottom-10 w-48 h-48 rounded-full bg-brand/30 blur-2xl"></div>
+        <div class="w-14 h-14 rounded-2xl bg-white/10 text-brand grid place-items-center">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18.4 5.6a9 9 0 010 12.8M5.6 18.4a9 9 0 010-12.8M12 12h.01M15 9a4.2 4.2 0 010 6M9 15a4.2 4.2 0 010-6"/></svg>
+        </div>
+        <h3 class="mt-5 text-xl font-bold">Service, Training &amp; Upgrades</h3>
+        <p class="mt-2 text-slate-300 relative">Installation, operator training, service contracts and technology upgrades over the life of your system.</p>
+        <a href="#" class="wa-link mt-5 relative inline-flex items-center gap-2 bg-wa hover:bg-wa-600 text-white font-bold text-sm px-5 py-2.5 rounded-full" data-msg="Hi iMailBux, I need service or support for my sorting system.">Ask support on WhatsApp</a>
+      </article>
+    </div>
+
+    <!-- Who we serve -->
+    <div class="mt-14 bg-white rounded-3xl border border-slate-200 p-8 reveal">
+      <h3 class="font-display font-extrabold text-xl text-navy">Who we help</h3>
+      <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+        <div class="flex gap-3"><span class="mt-0.5 w-6 h-6 shrink-0 rounded-full bg-brand text-white grid place-items-center text-xs">✓</span><p><b class="text-navy">E-commerce &amp; 3PL</b><br><span class="text-slate-600">Cut manual labor and speed up fulfillment.</span></p></div>
+        <div class="flex gap-3"><span class="mt-0.5 w-6 h-6 shrink-0 rounded-full bg-brand text-white grid place-items-center text-xs">✓</span><p><b class="text-navy">Mail service bureaus</b><br><span class="text-slate-600">Lower postage and processing costs.</span></p></div>
+        <div class="flex gap-3"><span class="mt-0.5 w-6 h-6 shrink-0 rounded-full bg-brand text-white grid place-items-center text-xs">✓</span><p><b class="text-navy">Postal operators</b><br><span class="text-slate-600">Automate special projects or replace manual sorting.</span></p></div>
+        <div class="flex gap-3"><span class="mt-0.5 w-6 h-6 shrink-0 rounded-full bg-brand text-white grid place-items-center text-xs">✓</span><p><b class="text-navy">Corporate &amp; government</b><br><span class="text-slate-600">Route incoming mail and parcels by name.</span></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <p class="text-brand font-bold text-sm uppercase tracking-widest">Easy to get started</p>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">From first message to running system in 4 steps</h2>
+    </div>
+    <div class="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+      <div class="hidden lg:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-gradient-to-r from-brand/0 via-brand/40 to-brand/0"></div>
+      <div class="reveal text-center relative">
+        <div class="mx-auto w-16 h-16 rounded-full bg-brand text-white grid place-items-center font-display font-extrabold text-xl shadow-lg shadow-brand/30 relative">1</div>
+        <h3 class="mt-4 font-bold text-navy text-lg">Message us</h3>
+        <p class="mt-1 text-slate-600 text-sm">Tap WhatsApp, call or fill the quick quote form. It takes under a minute.</p>
+      </div>
+      <div class="reveal text-center relative">
+        <div class="mx-auto w-16 h-16 rounded-full bg-navy text-white grid place-items-center font-display font-extrabold text-xl">2</div>
+        <h3 class="mt-4 font-bold text-navy text-lg">Talk to an expert</h3>
+        <p class="mt-1 text-slate-600 text-sm">A sales agent learns your volumes, mail or parcel types and goals.</p>
+      </div>
+      <div class="reveal text-center relative">
+        <div class="mx-auto w-16 h-16 rounded-full bg-navy text-white grid place-items-center font-display font-extrabold text-xl">3</div>
+        <h3 class="mt-4 font-bold text-navy text-lg">Design &amp; quote</h3>
+        <p class="mt-1 text-slate-600 text-sm">We design a system around your needs and send a clear, fair quote.</p>
+      </div>
+      <div class="reveal text-center relative">
+        <div class="mx-auto w-16 h-16 rounded-full bg-navy text-white grid place-items-center font-display font-extrabold text-xl">4</div>
+        <h3 class="mt-4 font-bold text-navy text-lg">Install &amp; support</h3>
+        <p class="mt-1 text-slate-600 text-sm">Delivery, installation, training and ongoing service for years to come.</p>
+      </div>
+    </div>
+
+    <!-- Quick access strip -->
+    <div class="mt-16 grid md:grid-cols-3 gap-4 reveal">
+      <a href="#" class="wa-link group flex items-center gap-4 p-5 rounded-2xl bg-wa/10 border border-wa/30 hover:bg-wa/20 transition" data-msg="Hi iMailBux, I'd like to place an order.">
+        <span class="w-12 h-12 rounded-xl bg-wa text-white grid place-items-center text-xl">💬</span>
+        <span><b class="block text-navy">Order now</b><span class="text-sm text-slate-600">Chat with sales on WhatsApp</span></span>
+      </a>
+      <button data-open-quote class="group text-left flex items-center gap-4 p-5 rounded-2xl bg-brand-50 border border-brand/30 hover:bg-brand/20 transition">
+        <span class="w-12 h-12 rounded-xl bg-brand text-white grid place-items-center text-xl">📝</span>
+        <span><b class="block text-navy">Quote now</b><span class="text-sm text-slate-600">Tell us what you need in 60 seconds</span></span>
+      </button>
+      <a href="tel:+18603443333" class="group flex items-center gap-4 p-5 rounded-2xl bg-navy-50 border border-navy/10 hover:bg-navy/10 transition">
+        <span class="w-12 h-12 rounded-xl bg-navy text-white grid place-items-center text-xl">📞</span>
+        <span><b class="block text-navy">Call us</b><span class="text-sm text-slate-600">+1 860-344-3333</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="reveal relative">
+        <img src="https://images.pexels.com/photos/6169644/pexels-photo-6169644.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" alt="Delivery team reviewing parcel details" class="rounded-3xl shadow-xl w-full h-[420px] object-cover" loading="lazy">
+        <div class="absolute -bottom-6 -right-2 sm:-right-6 bg-brand text-white rounded-2xl px-6 py-5 shadow-xl">
+          <p class="font-display text-3xl font-extrabold leading-none">29+</p>
+          <p class="text-sm font-semibold mt-1">years of innovation</p>
+        </div>
+      </div>
+      <div class="reveal">
+        <p class="text-brand font-bold text-sm uppercase tracking-widest">About us</p>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">ID Mail Systems, Inc. is now <span class="text-brand">iMailBux</span></h2>
+        <p class="mt-4 text-slate-600 text-lg">Same people and same engineering, in a lighter and faster online home. We design and manufacture parcel and mail sorting systems that help customers around the world process more with less cost.</p>
+
+        <!-- Tabs -->
+        <div class="mt-8" role="tablist" aria-label="About sections">
+          <div class="flex gap-2 p-1 bg-white border border-slate-200 rounded-full w-fit">
+            <button role="tab" aria-selected="true" data-tab="story" class="tab-btn px-5 py-2 rounded-full text-sm font-bold transition">Our Story</button>
+            <button role="tab" aria-selected="false" data-tab="mission" class="tab-btn px-5 py-2 rounded-full text-sm font-bold transition">Mission</button>
+            <button role="tab" aria-selected="false" data-tab="values" class="tab-btn px-5 py-2 rounded-full text-sm font-bold transition">Why Us</button>
+          </div>
+          <div class="mt-6 min-h-[200px]">
+            <div data-panel="story" class="tab-panel text-slate-600 space-y-3">
+              <p>Founded in 1997 in Connecticut, ID Mail Systems began by building mail automation for cross-border and USPS presort mailers. Over the years we grew into one of the key names in affordable parcel and package sorting for fulfillment, 3PL and e-commerce.</p>
+              <p>With 200+ installations worldwide, some of our original systems from 20 years ago are still in daily use. We kept them current through software and technology upgrades.</p>
+            </div>
+            <div data-panel="mission" class="tab-panel hidden text-slate-600 space-y-3">
+              <p>Our mission is to deliver a complete solution, not just a machine. We work closely with each customer to understand their needs. Then we design, configure and install the equipment, train the team and support it for the long haul.</p>
+              <p>We aim to reduce costs, increase revenue and improve service for operations of every size.</p>
+            </div>
+            <div data-panel="values" class="tab-panel hidden">
+              <ul class="grid sm:grid-cols-2 gap-3 text-sm">
+                <li class="bg-white border border-slate-200 rounded-xl p-4"><b class="text-navy block">We listen first</b><span class="text-slate-600">You help shape the design.</span></li>
+                <li class="bg-white border border-slate-200 rounded-xl p-4"><b class="text-navy block">Modular &amp; affordable</b><span class="text-slate-600">Start small, add systems later.</span></li>
+                <li class="bg-white border border-slate-200 rounded-xl p-4"><b class="text-navy block">Built to last</b><span class="text-slate-600">Robust, reliable and easy to use.</span></li>
+                <li class="bg-white border border-slate-200 rounded-xl p-4"><b class="text-navy block">One team, end to end</b><span class="text-slate-600">Design, build, install, service.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="mt-20 reveal">
+      <h3 class="font-display font-extrabold text-2xl text-navy text-center">Our journey</h3>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white rounded-2xl p-6 border-t-4 border-brand shadow-sm"><p class="font-display font-extrabold text-2xl text-brand">1997</p><p class="mt-1 font-bold text-navy">Company founded</p><p class="text-sm text-slate-600 mt-1">ID Mail Systems launches in Connecticut.</p></div>
+        <div class="bg-white rounded-2xl p-6 border-t-4 border-navy shadow-sm"><p class="font-display font-extrabold text-2xl text-navy">2000s</p><p class="mt-1 font-bold text-navy">Global mail systems</p><p class="text-sm text-slate-600 mt-1">Cross-border and postal sorting installed worldwide.</p></div>
+        <div class="bg-white rounded-2xl p-6 border-t-4 border-brand shadow-sm"><p class="font-display font-extrabold text-2xl text-brand">2021</p><p class="mt-1 font-bold text-navy">Parcel focus</p><p class="text-sm text-slate-600 mt-1">Rebrand to ID Parcel &amp; Mail Solutions for the e-commerce boom.</p></div>
+        <div class="bg-white rounded-2xl p-6 border-t-4 border-navy shadow-sm"><p class="font-display font-extrabold text-2xl text-navy">Today</p><p class="mt-1 font-bold text-navy">Welcome to iMailBux</p><p class="text-sm text-slate-600 mt-1">A lighter, faster way to reach our sales and support team.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section id="leadership" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <p class="text-brand font-bold text-sm uppercase tracking-widest">Leadership</p>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">The people behind every system</h2>
+      <p class="mt-4 text-slate-600">Engineers, builders and problem-solvers with decades of mail and parcel automation experience.</p>
+    </div>
+
+    <!-- CEO feature -->
+    <div class="mt-12 reveal bg-navy rounded-3xl text-white p-8 lg:p-10 grid lg:grid-cols-[auto_1fr] gap-8 items-center relative overflow-hidden">
+      <div class="absolute inset-0 grid-bg opacity-60"></div>
+      <div class="relative w-28 h-28 lg:w-36 lg:h-36 rounded-3xl bg-gradient-to-br from-brand to-brand-600 grid place-items-center font-display font-extrabold text-4xl lg:text-5xl shadow-xl">JF</div>
+      <div class="relative">
+        <p class="text-brand font-bold text-xs uppercase tracking-widest">President &amp; CEO</p>
+        <h3 class="text-2xl lg:text-3xl font-extrabold mt-1">Jerry Fenerty</h3>
+        <p class="mt-3 text-slate-200 max-w-3xl">Jerry sets the company's strategic direction and fosters a culture of curiosity, creativity, fairness and respect. He stays hands-on with system sales and learns from every customer. Under his leadership, the company grew from a cross-border mail sorting leader into a key player in affordable parcel sorting for fulfillment, 3PL and e-commerce.</p>
+        <a href="#" class="wa-link mt-5 inline-flex items-center gap-2 bg-white text-navy hover:bg-brand hover:text-white font-bold text-sm px-5 py-2.5 rounded-full transition" data-msg="Hi iMailBux, I'd like to be connected with the leadership team.">Contact the team →</a>
+      </div>
+    </div>
+
+    <!-- Team grid -->
+    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="reveal bg-white rounded-2xl border border-slate-200 p-6 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-16 h-16 rounded-2xl bg-navy text-white grid place-items-center font-display font-extrabold text-xl">ME</div>
+        <h3 class="mt-4 font-bold text-navy text-lg">Michael Eaton</h3>
+        <p class="text-brand text-xs font-bold uppercase tracking-wider">VP, Software Engineering</p>
+        <p class="mt-3 text-sm text-slate-600">Lead software engineer and project manager for parcel automation projects. He designs the API integrations with vendors and customers.</p>
+      </article>
+      <article class="reveal bg-white rounded-2xl border border-slate-200 p-6 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-16 h-16 rounded-2xl bg-brand text-white grid place-items-center font-display font-extrabold text-xl">N</div>
+        <h3 class="mt-4 font-bold text-navy text-lg">Nicholas</h3>
+        <p class="text-brand text-xs font-bold uppercase tracking-wider">Director of Operations</p>
+        <p class="mt-3 text-sm text-slate-600">With the company since 2004. He leads installations at home and abroad and manages the field service and manufacturing technicians.</p>
+      </article>
+      <article class="reveal bg-white rounded-2xl border border-slate-200 p-6 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-16 h-16 rounded-2xl bg-navy-700 text-white grid place-items-center font-display font-extrabold text-xl">A</div>
+        <h3 class="mt-4 font-bold text-navy text-lg">Alpesh</h3>
+        <p class="text-brand text-xs font-bold uppercase tracking-wider">Electrical Systems &amp; Controls</p>
+        <p class="mt-3 text-sm text-slate-600">Leads engineering. He oversees control systems for sorting logic, conveyor speeds and routing, plus testing, safety and documentation.</p>
+      </article>
+      <article class="reveal bg-white rounded-2xl border border-slate-200 p-6 hover:shadow-xl hover:-translate-y-1 transition">
+        <div class="w-16 h-16 rounded-2xl bg-brand text-white grid place-items-center font-display font-extrabold text-xl">JC</div>
+        <h3 class="mt-4 font-bold text-navy text-lg">Jeff Craigie, P.E.</h3>
+        <p class="text-brand text-xs font-bold uppercase tracking-wider">Engineering Advisor</p>
+        <p class="mt-3 text-sm text-slate-600">A licensed Professional Engineer with 40 years in mail insertion, extraction and sortation equipment. He mentors the engineering team.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-20 bg-navy text-white relative overflow-hidden">
+  <div class="absolute inset-0 grid-bg opacity-60"></div>
+  <div class="relative max-w-7xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <p class="text-brand font-bold text-sm uppercase tracking-widest">Customer love</p>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">What our customers are saying</h2>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-6">
+      <figure class="reveal bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-7">
+        <div class="text-brand text-5xl font-display leading-none">“</div>
+        <blockquote class="text-slate-100 text-sm leading-relaxed">I truly appreciate the flexible, creative, and reasonably priced approach to automation and support that ID provides our companies.</blockquote>
+        <figcaption class="mt-5"><b>Bill Sickenberger</b><br><span class="text-xs text-slate-300">CEO, The Mail Group</span></figcaption>
+      </figure>
+      <figure class="reveal bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-7">
+        <div class="text-brand text-5xl font-display leading-none">“</div>
+        <blockquote class="text-slate-100 text-sm leading-relaxed">ID is a key technology partner for Asendia USA. Their software and creativity have allowed us to keep systems in production for decades with a tremendous return on investment.</blockquote>
+        <figcaption class="mt-5"><b>Rob DiVincenzo</b><br><span class="text-xs text-slate-300">CEO, Asendia USA</span></figcaption>
+      </figure>
+      <figure class="reveal bg-white/10 backdrop-blur border border-white/15 rounded-2xl p-7">
+        <div class="text-brand text-5xl font-display leading-none">“</div>
+        <blockquote class="text-slate-100 text-sm leading-relaxed">ID really understood our business and tailored a system that met our critical processing needs with a robust and economical solution.</blockquote>
+        <figcaption class="mt-5"><b>Fabrizio Alvear</b><br><span class="text-xs text-slate-300">VP, ePost Global Shipping LLC</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-20 bg-slate-50">
+  <div class="max-w-3xl mx-auto px-4">
+    <div class="text-center reveal">
+      <p class="text-brand font-bold text-sm uppercase tracking-widest">FAQ</p>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">Quick answers</h2>
+    </div>
+    <div class="mt-10 space-y-3 reveal">
+      <details class="bg-white rounded-2xl border border-slate-200 p-5 group" open>
+        <summary class="flex items-center justify-between font-bold text-navy">Is ID Mail Systems the same company as iMailBux?
+          <svg class="chev w-5 h-5 text-brand transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p class="mt-3 text-slate-600 text-sm">Yes. ID Mail Systems, Inc. (also known as ID Parcel &amp; Mail Solutions) is moving from idparcelandmail.com to imailbux.com. It's the same team, products and support.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-slate-200 p-5">
+        <summary class="flex items-center justify-between font-bold text-navy">How fast can I get a quote?
+          <svg class="chev w-5 h-5 text-brand transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p class="mt-3 text-slate-600 text-sm">Message us on WhatsApp or use the quote form and a sales agent will respond during business hours. Customized systems get a detailed quote after a short needs discussion.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-slate-200 p-5">
+        <summary class="flex items-center justify-between font-bold text-navy">Do you serve small operations?
+          <svg class="chev w-5 h-5 text-brand transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p class="mt-3 text-slate-600 text-sm">Yes. We focus on low-to-mid volume operations with table-top and modular systems that can expand as your volume grows.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-slate-200 p-5">
+        <summary class="flex items-center justify-between font-bold text-navy">Do you install and support systems internationally?
+          <svg class="chev w-5 h-5 text-brand transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p class="mt-3 text-slate-600 text-sm">Yes. Our field engineers have installed and serviced systems across the USA, Europe, Brazil and beyond, including training and service contracts.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-slate-200 p-5">
+        <summary class="flex items-center justify-between font-bold text-navy">Can the system connect to my software or carrier?
+          <svg class="chev w-5 h-5 text-brand transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <p class="mt-3 text-slate-600 text-sm">Yes. Our software team designs and integrates APIs with customer and vendor systems, and can work directly with your IT team.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <p class="text-brand font-bold text-sm uppercase tracking-widest">Contact us</p>
+      <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">Talk to customer care right now</h2>
+      <p class="mt-4 text-slate-600">Send your message straight to WhatsApp for the fastest reply, or email it to our team. Your choice.</p>
+    </div>
+
+    <div class="mt-12 grid lg:grid-cols-5 gap-8">
+      <!-- Info -->
+      <div class="lg:col-span-2 space-y-4 reveal">
+        <a href="#" class="wa-link block rounded-2xl bg-wa text-white p-6 hover:bg-wa-600 transition shadow-lg shadow-wa/30" data-msg="Hi iMailBux, I have a question.">
+          <div class="flex items-center gap-4">
+            <svg class="w-12 h-12 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 01-2.4-1.5 9 9 0 01-1.6-2c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 000-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.8 1.1 2.8.7 3.3.7a2.8 2.8 0 001.9-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2z"/></svg>
+            <div><p class="font-display font-extrabold text-xl">Chat on WhatsApp</p><p class="text-white/90 text-sm">Fastest way to reach a sales agent</p></div>
+          </div>
+        </a>
+
+        <div class="rounded-2xl border border-slate-200 p-6 space-y-5 bg-slate-50">
+          <div class="flex gap-4"><span class="w-11 h-11 rounded-xl bg-navy text-white grid place-items-center shrink-0">📍</span><div><p class="font-bold text-navy">Visit us</p><p class="text-sm text-slate-600">515 John Downey Drive<br>New Britain, CT 06051-2435, USA</p></div></div>
+          <div class="flex gap-4"><span class="w-11 h-11 rounded-xl bg-navy text-white grid place-items-center shrink-0">📞</span><div><p class="font-bold text-navy">Call</p><p class="text-sm text-slate-600"><a class="hover:text-brand" href="tel:+18603443333">+1 860-344-3333</a> · Fax +1 860-344-3334<br><a class="hover:text-brand" href="tel:+18884362649">1-888-IDMAIL9</a></p></div></div>
+          <div class="flex gap-4"><span class="w-11 h-11 rounded-xl bg-navy text-white grid place-items-center shrink-0">✉️</span><div><p class="font-bold text-navy">Email</p><p class="text-sm text-slate-600"><a class="hover:text-brand" href="mailto:sales@imailbux.com">sales@imailbux.com</a><br><a class="hover:text-brand" href="mailto:support@imailbux.com">support@imailbux.com</a></p></div></div>
+          <div class="flex gap-4"><span class="w-11 h-11 rounded-xl bg-navy text-white grid place-items-center shrink-0">🕗</span><div><p class="font-bold text-navy">Hours</p><p class="text-sm text-slate-600">Mon–Fri, 8:00am – 5:00pm (ET)<br>WhatsApp &amp; email monitored after hours</p></div></div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-slate-200 h-56">
+          <iframe title="Map to 515 John Downey Drive, New Britain CT" class="w-full h-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=515+John+Downey+Drive+New+Britain+CT+06051&output=embed"></iframe>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="lg:col-span-3 reveal">
+        <form id="contactForm" class="bg-white rounded-3xl border border-slate-200 shadow-xl p-6 sm:p-9" novalidate>
+          <h3 class="font-display font-extrabold text-2xl text-navy">Send us a message</h3>
+          <p class="text-sm text-slate-500 mt-1">Fill in once, then choose how to send it.</p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-4">
+            <div><label for="c_name" class="block text-sm font-semibold text-navy mb-1.5">Full name *</label><input id="c_name" class="field" type="text" placeholder="Jane Smith" autocomplete="name" required></div>
+            <div><label for="c_company" class="block text-sm font-semibold text-navy mb-1.5">Company</label><input id="c_company" class="field" type="text" placeholder="Acme Fulfillment" autocomplete="organization"></div>
+            <div><label for="c_email" class="block text-sm font-semibold text-navy mb-1.5">Email *</label><input id="c_email" class="field" type="email" placeholder="you@company.com" autocomplete="email" required></div>
+            <div><label for="c_phone" class="block text-sm font-semibold text-navy mb-1.5">Phone / WhatsApp</label><input id="c_phone" class="field" type="tel" placeholder="+1 555 123 4567" autocomplete="tel"></div>
+            <div class="sm:col-span-2">
+              <label for="c_topic" class="block text-sm font-semibold text-navy mb-1.5">Inquiry type</label>
+              <select id="c_topic" class="field">
+                <option>Request a quote</option>
+                <option>Place an order</option>
+                <option>Product information</option>
+                <option>Service / technical support</option>
+                <option>Partnership</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2"><label for="c_msg" class="block text-sm font-semibold text-navy mb-1.5">Your message *</label><textarea id="c_msg" rows="5" class="field resize-y" placeholder="Tell us about your volumes, mail or parcel types, and what you want to achieve..." required></textarea></div>
+          </div>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-3">
+            <button type="button" id="sendWA" class="inline-flex items-center justify-center gap-2 bg-wa hover:bg-wa-600 text-white font-bold px-6 py-4 rounded-xl transition shadow-lg shadow-wa/30">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 01-2.4-1.5 9 9 0 01-1.6-2c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 000-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.8 1.1 2.8.7 3.3.7a2.8 2.8 0 001.9-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2z"/></svg>
+              Send via WhatsApp</button>
+            <button type="button" id="sendEmail" class="inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-700 text-white font-bold px-6 py-4 rounded-xl transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M5 5h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg>
+              Send via Email</button>
+          </div>
+          <p id="formStatus" class="mt-4 text-sm font-semibold hidden" role="status"></p>
+          <p class="mt-4 text-xs text-slate-400">By sending, you agree to be contacted about your inquiry. We never share your details.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="px-4 pb-20 bg-white">
+  <div class="max-w-7xl mx-auto relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand to-brand-600 text-white p-10 lg:p-14 grid lg:grid-cols-[1fr_auto] gap-8 items-center">
+    <div class="absolute -right-16 -top-16 w-72 h-72 rounded-full bg-white/10"></div>
+    <div class="relative">
+      <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Ready to sort smarter?</h2>
+      <p class="mt-3 text-white/90 max-w-xl">Tell us what you process today. A sales agent will suggest the right system and a clear price.</p>
+    </div>
+    <div class="relative flex flex-wrap gap-3">
+      <button data-open-quote class="bg-white text-brand-600 hover:bg-navy hover:text-white font-bold px-7 py-4 rounded-full transition">Get a Quote</button>
+      <a href="#" class="wa-link bg-navy hover:bg-black text-white font-bold px-7 py-4 rounded-full transition" data-msg="Hi iMailBux, I'm ready to talk to sales.">Order on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-navy text-slate-300">
+  <div class="max-w-7xl mx-auto px-4 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <div class="flex items-center gap-2.5">
+        <svg class="w-10 h-10" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#fff"/><path d="M14 22l18 13 18-13v22H14z" fill="#ff6b1a"/><path d="M14 22h36L32 35z" fill="#0b2545"/></svg>
+        <span class="font-display font-extrabold text-xl text-white">i<span class="text-brand">Mail</span>Bux</span>
+      </div>
+      <p class="mt-4 text-sm">Parcel and mail sorting automation by ID Mail Systems, Inc. Designing smarter systems since 1997.</p>
+    </div>
+    <div>
+      <h4 class="text-white font-bold mb-4">Explore</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a class="hover:text-brand" href="#services">What We Offer</a></li>
+        <li><a class="hover:text-brand" href="#how">How It Works</a></li>
+        <li><a class="hover:text-brand" href="#about">About</a></li>
+        <li><a class="hover:text-brand" href="#leadership">Leadership</a></li>
+        <li><a class="hover:text-brand" href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-bold mb-4">Get in touch</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a class="hover:text-brand" href="tel:+18603443333">+1 860-344-3333</a></li>
+        <li><a class="hover:text-brand" href="mailto:sales@imailbux.com">sales@imailbux.com</a></li>
+        <li>515 John Downey Drive,<br>New Britain, CT 06051</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-bold mb-4">Talk to a sales agent</h4>
+      <a href="#" class="wa-link inline-flex items-center gap-2 bg-wa hover:bg-wa-600 text-white font-bold text-sm px-5 py-3 rounded-full" data-msg="Hi iMailBux, I'd like to talk to a sales agent.">Chat on WhatsApp</a>
+      <button data-open-quote class="mt-3 block bg-brand hover:bg-brand-600 text-white font-bold text-sm px-5 py-3 rounded-full">Get a Quote</button>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+      <p>© <span id="year"></span> ID Mail Systems, Inc. All rights reserved. Formerly idparcelandmail.com</p>
+      <p>iMailBux.com</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="#" class="wa-link pulse-ring fixed z-40 bottom-5 right-5 flex items-center gap-2 bg-wa hover:bg-wa-600 text-white font-bold rounded-full pl-4 pr-4 sm:pr-5 py-3.5 shadow-2xl transition" data-msg="Hi iMailBux, I need help from customer care." aria-label="Chat with us on WhatsApp">
+  <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 01-2.4-1.5 9 9 0 01-1.6-2c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 000-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.8 1.1 2.8.7 3.3.7a2.8 2.8 0 001.9-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2z"/></svg>
+  <span class="hidden sm:inline text-sm">Chat with us</span>
+</a>
+
+<!-- QUOTE MODAL -->
+<div id="quoteModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="quoteTitle">
+  <div class="absolute inset-0 bg-navy/70 backdrop-blur-sm" data-close-quote></div>
+  <div class="relative bg-white rounded-3xl shadow-2xl w-full max-w-lg max-h-[92vh] overflow-y-auto">
+    <div class="bg-navy text-white rounded-t-3xl p-6 relative overflow-hidden">
+      <div class="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-brand/30"></div>
+      <button class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 grid place-items-center" data-close-quote aria-label="Close">✕</button>
+      <h3 id="quoteTitle" class="font-display font-extrabold text-2xl relative">Get your quote fast</h3>
+      <p class="text-sm text-slate-300 mt-1 relative">Answer a few quick questions. Your details go straight to a sales agent on WhatsApp.</p>
+    </div>
+    <form id="quoteForm" class="p-6 space-y-4" novalidate>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div><label for="q_name" class="block text-sm font-semibold text-navy mb-1.5">Your name *</label><input id="q_name" class="field" type="text" autocomplete="name" required></div>
+        <div><label for="q_company" class="block text-sm font-semibold text-navy mb-1.5">Company</label><input id="q_company" class="field" type="text" autocomplete="organization"></div>
+      </div>
+      <div><label for="q_interest" class="block text-sm font-semibold text-navy mb-1.5">I'm interested in</label>
+        <select id="q_interest" class="field">
+          <option>Packet Parcel Sorting System (PPSS)</option>
+          <option>Dispatcher MX Sorting System</option>
+          <option>OCR / Desktop Workstation</option>
+          <option>Cross-border / Postal automation</option>
+          <option>Custom solution</option>
+          <option>Not sure yet, need advice</option>
+        </select></div>
+      <div><label for="q_volume" class="block text-sm font-semibold text-navy mb-1.5">Daily volume (approx.)</label>
+        <select id="q_volume" class="field">
+          <option>Under 1,000 pieces / day</option>
+          <option>1,000 – 5,000 pieces / day</option>
+          <option>5,000 – 20,000 pieces / day</option>
+          <option>20,000+ pieces / day</option>
+          <option>Not sure</option>
+        </select></div>
+      <div><label for="q_phone" class="block text-sm font-semibold text-navy mb-1.5">Phone / email (optional)</label><input id="q_phone" class="field" type="text" placeholder="So we can follow up"></div>
+      <div><label for="q_note" class="block text-sm font-semibold text-navy mb-1.5">Anything else?</label><textarea id="q_note" rows="3" class="field" placeholder="Parcel sizes, timeline, current process..."></textarea></div>
+      <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-wa hover:bg-wa-600 text-white font-bold px-6 py-4 rounded-xl transition shadow-lg shadow-wa/30">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 01-2.4-1.5 9 9 0 01-1.6-2c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 000-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.4 6.4 0 001.3 3.4 14.6 14.6 0 005.6 4.9c2.8 1.1 2.8.7 3.3.7a2.8 2.8 0 001.9-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2z"/></svg>
+        Send quote request on WhatsApp</button>
+      <button type="button" id="quoteEmail" class="w-full text-center text-sm font-semibold text-navy hover:text-brand">Prefer email? Send this quote request by email instead</button>
+    </form>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   CONFIGURATION - edit these values before going live
+   ========================================================= */
+const CONFIG = {
+  // WhatsApp number in international format, digits only (no +, spaces or dashes)
+  WHATSAPP_NUMBER: "18603443333",
+  // Inquiries from the contact form are addressed to these emails
+  EMAIL_TO: ["sales@imailbux.com"],
+  EMAIL_CC: ["support@imailbux.com"],
+  // OPTIONAL: paste a Formspree (https://formspree.io) endpoint like "https://formspree.io/f/xxxxxxx"
+  // to deliver emails directly from the page without opening the visitor's email app.
+  FORM_ENDPOINT: ""
+};
+
+/* ---------- helpers ---------- */
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const waURL = (text) => `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+/* ---------- WhatsApp links ---------- */
+$$('.wa-link').forEach(a => {
+  a.href = waURL(a.dataset.msg || "Hi iMailBux, I'd like some help.");
+  a.target = "_blank"; a.rel = "noopener";
+});
+
+/* ---------- mobile menu ---------- */
+const menuBtn = $('#menuBtn'), mobileMenu = $('#mobileMenu');
+menuBtn.addEventListener('click', () => {
+  const open = mobileMenu.classList.toggle('hidden') === false;
+  menuBtn.setAttribute('aria-expanded', open);
+});
+$$('#mobileMenu a[href^="#"]').forEach(a => a.addEventListener('click', () => { mobileMenu.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', false); }));
+
+/* ---------- header shadow ---------- */
+addEventListener('scroll', () => $('#header').classList.toggle('shadow-md', scrollY > 10), {passive:true});
+
+/* ---------- active nav link ---------- */
+const navLinks = $$('.nav-link');
+const sectionObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+  });
+}, { rootMargin: '-40% 0px -55% 0px' });
+['services','how','about','leadership','faq','contact'].forEach(id => sectionObs.observe($('#'+id)));
+
+/* ---------- reveal on scroll ---------- */
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); revealObs.unobserve(e.target); } });
+}, { threshold: .12 });
+$$('.reveal').forEach((el,i) => { el.style.transitionDelay = (i % 4) * 80 + 'ms'; revealObs.observe(el); });
+
+/* ---------- counters ---------- */
+const countObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, end = +el.dataset.count, dur = 1400, start = performance.now();
+    const tick = now => {
+      const p = Math.min((now - start) / dur, 1), v = Math.round(end * (1 - Math.pow(1 - p, 3)));
+      el.textContent = v; if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick); countObs.unobserve(el);
+  });
+}, { threshold: .6 });
+$$('[data-count]').forEach(el => countObs.observe(el));
+
+/* ---------- tabs ---------- */
+function setTab(name) {
+  $$('.tab-btn').forEach(b => {
+    const on = b.dataset.tab === name;
+    b.setAttribute('aria-selected', on);
+    b.className = 'tab-btn px-5 py-2 rounded-full text-sm font-bold transition ' + (on ? 'bg-navy text-white shadow' : 'text-slate-600 hover:text-navy');
+  });
+  $$('.tab-panel').forEach(p => p.classList.toggle('hidden', p.dataset.panel !== name));
+}
+$$('.tab-btn').forEach(b => b.addEventListener('click', () => setTab(b.dataset.tab)));
+setTab('story');
+
+/* ---------- quote modal ---------- */
+const modal = $('#quoteModal');
+function openQuote(interest) {
+  if (interest) $('#q_interest').value = interest;
+  modal.classList.remove('hidden'); modal.classList.add('flex');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => $('#q_name').focus(), 50);
+}
+function closeQuote() {
+  modal.classList.add('hidden'); modal.classList.remove('flex');
+  document.body.style.overflow = '';
+}
+$$('[data-open-quote]').forEach(b => b.addEventListener('click', () => { mobileMenu.classList.add('hidden'); openQuote(b.dataset.interest); }));
+$$('[data-close-quote]').forEach(b => b.addEventListener('click', closeQuote));
+addEventListener('keydown', e => { if (e.key === 'Escape') closeQuote(); });
+
+function quoteText() {
+  return [
+    "*New Quote Request - iMailBux*",
+    `Name: ${$('#q_name').value.trim()}`,
+    `Company: ${$('#q_company').value.trim() || '-'}`,
+    `Interested in: ${$('#q_interest').value}`,
+    `Daily volume: ${$('#q_volume').value}`,
+    `Contact: ${$('#q_phone').value.trim() || '-'}`,
+    `Notes: ${$('#q_note').value.trim() || '-'}`
+  ].join("\n");
+}
+function validate(fields) {
+  let ok = true;
+  fields.forEach(f => {
+    const bad = !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value.trim()));
+    f.classList.toggle('invalid', bad);
+    if (bad) ok = false;
+  });
+  const first = fields.find(f => f.classList.contains('invalid')); if (first) first.focus();
+  return ok;
+}
+$$('.field').forEach(f => f.addEventListener('input', () => f.classList.remove('invalid')));
+
+$('#quoteForm').addEventListener('submit', e => {
+  e.preventDefault();
+  if (!validate([$('#q_name')])) return;
+  window.open(waURL(quoteText()), '_blank', 'noopener');
+  closeQuote();
+});
+$('#quoteEmail').addEventListener('click', () => {
+  if (!validate([$('#q_name')])) return;
+  openMail("Quote request - " + $('#q_interest').value, quoteText().replace(/\*/g, ''));
+  closeQuote();
+});
+
+/* ---------- email ---------- */
+function openMail(subject, body) {
+  const to = CONFIG.EMAIL_TO.join(',');
+  const cc = CONFIG.EMAIL_CC.length ? `&cc=${encodeURIComponent(CONFIG.EMAIL_CC.join(','))}` : '';
+  location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}${cc}&body=${encodeURIComponent(body)}`;
+}
+
+/* ---------- contact form ---------- */
+const status = $('#formStatus');
+function showStatus(msg, good=true) {
+  status.textContent = msg; status.classList.remove('hidden', 'text-green-600', 'text-red-600');
+  status.classList.add(good ? 'text-green-600' : 'text-red-600');
+}
+function contactText() {
+  return [
+    `Inquiry type: ${$('#c_topic').value}`,
+    `Name: ${$('#c_name').value.trim()}`,
+    `Company: ${$('#c_company').value.trim() || '-'}`,
+    `Email: ${$('#c_email').value.trim()}`,
+    `Phone: ${$('#c_phone').value.trim() || '-'}`,
+    "",
+    "Message:",
+    $('#c_msg').value.trim()
+  ].join("\n");
+}
+$('#sendWA').addEventListener('click', () => {
+  if (!validate([$('#c_name'), $('#c_email'), $('#c_msg')])) { showStatus('Please complete the required fields.', false); return; }
+  const text = "*iMailBux Website Inquiry*\n" + contactText();
+  window.open(waURL(text), '_blank', 'noopener');
+  showStatus('Opening WhatsApp. Press send there to reach a sales agent.');
+});
+$('#sendEmail').addEventListener('click', async () => {
+  if (!validate([$('#c_name'), $('#c_email'), $('#c_msg')])) { showStatus('Please complete the required fields.', false); return; }
+  const subject = `${$('#c_topic').value} - ${$('#c_name').value.trim()}`;
+  const body = contactText();
+  if (CONFIG.FORM_ENDPOINT) {
+    try {
+      const btn = $('#sendEmail'); btn.disabled = true; btn.style.opacity = .6;
+      const r = await fetch(CONFIG.FORM_ENDPOINT, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ _subject: subject, name: $('#c_name').value, company: $('#c_company').value, email: $('#c_email').value, phone: $('#c_phone').value, topic: $('#c_topic').value, message: $('#c_msg').value, _replyto: $('#c_email').value })
+      });
+      btn.disabled = false; btn.style.opacity = 1;
+      if (r.ok) { showStatus('Thank you! Your inquiry has been emailed to our team. We will reply shortly.'); $('#contactForm').reset(); }
+      else throw new Error();
+    } catch { showStatus('Could not send automatically. Opening your email app instead.', false); openMail(subject, body); }
+  } else {
+    openMail(subject, body);
+    showStatus('Opening your email app with your message addressed to ' + CONFIG.EMAIL_TO.join(', ') + '. Press send to finish.');
+  }
+});
+
+$('#year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
